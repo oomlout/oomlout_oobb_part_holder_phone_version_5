@@ -12,6 +12,8 @@ import copy
 import math
 import oobb
 
+SHELL_CORNER_RADIUS_MM = 5
+
 PHONE_MODELS = {
     "phone_ios_iphone_11": {
         "name": "Apple iPhone 11",
@@ -581,6 +583,7 @@ def get_shell(thing, **kwargs):
     p3["width"] = d["width"]
     p3["height"] = d["height"]
     p3["depth"] = d["depth"]
+    p3["r"] = SHELL_CORNER_RADIUS_MM
     p3["pos"] = [0, 0, 0]
     oobb.append_full(**p3)
     p3 = copy.deepcopy(kwargs)
@@ -953,7 +956,7 @@ def get_mounting_holes(**kwargs):
             p3 = {
                 "point": [x, y],
                 "size": [d["width_mm"], d["height_mm"]],
-                "radius": 5,
+                "radius": SHELL_CORNER_RADIUS_MM,
             }
             if rounded_rectangle_distance(**p3) > -clearance:
                 continue

@@ -23,9 +23,6 @@ def main(**kwargs):
 
     import working
     working.run(**kwargs)
-    if kwargs["export_stl"]:
-        import working_3mf
-        working_3mf.main(filter=kwargs.get("filter", ""))
 
 if __name__ == '__main__':
     kwargs = {}

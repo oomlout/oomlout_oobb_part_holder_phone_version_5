@@ -20,6 +20,7 @@ def run(**kwargs):
     run_svg = kwargs.pop("run_svg", False)
     run_action = kwargs.pop("run_action", False)
     generate_stl = kwargs.pop("generate_stl", False)
+    slice_profiles = kwargs.pop("slice_profiles", False)
     native_mode = working_cad.solidcraft_mode(kwargs.pop("run_solidcraft", False))
     native_options = copy.deepcopy(kwargs.pop("solidcraft_context", {}) or {})
     native_options["export_extras"] = kwargs.pop("export_extras", native_options.get("export_extras", False))
@@ -57,6 +58,7 @@ def run(**kwargs):
         options = copy.deepcopy(kwargs)
         options["run_scad"] = run_scad
         options["generate_stl"] = generate_stl
+        options["slice_profiles"] = slice_profiles
         working_action.main(**options)
 
     if native_mode:
@@ -66,4 +68,4 @@ def run(**kwargs):
 
 if __name__ == "__main__":
     from phone_catalogue import cli_options
-    main(**cli_options())
+    main(**cli_options(with_slice=True))

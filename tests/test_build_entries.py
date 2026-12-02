@@ -32,6 +32,20 @@ def run_entry(filename, **kwargs):
 
 
 class BuildEntryTests(unittest.TestCase):
+    def test_publication_builds_print_projects_before_guides_and_readmes(self):
+        calls = []
+        def backend(name):
+            return SimpleNamespace(main=lambda **options: calls.append((name, options)))
+
+        with patch.dict(sys.modules, {name: backend(name) for name in (
+                "working_3mf", "phone_assembly", "working_navigation")}):
+            load("working_action.py").main(filter="iphone_6_phone_model", slice_profiles=True,
+                                           run_scad=True, generate_stl=True)
+
+        self.assertEqual([name for name, _ in calls], ["working_3mf", "phone_assembly", "working_navigation"])
+        self.assertEqual(calls[0][1], {
+            "filter": "iphone_6_phone_model", "slice_profiles": True, "publish_readme": False})
+
     def test_make_all_runs_both_backends_after_population(self):
         calls = run_entry("action_make_all.py")
         self.assertEqual([name for name, _ in calls], list(BACKENDS))

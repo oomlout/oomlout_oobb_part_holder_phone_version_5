@@ -305,6 +305,7 @@ thing:
           - 149
           - 89
           - 12.0
+          r: 5
           pos:
           - 0
           - 0
@@ -46027,6 +46028,7 @@ thing:
           - 149
           - 89
           - 12.0
+          r: 5
           pos:
           - 0
           - 0
@@ -49432,6 +49434,7 @@ thing:
             - 37.5
         half: rear
         shape: oobb_plate
+        r: 5
       - depth: 12.0
         height: 6
         oobb_name: holder_basic
@@ -108607,6 +108610,7 @@ thing:
             - 37.5
         half: front
         shape: oobb_plate
+        r: 5
       - depth: 12.0
         height: 6
         oobb_name: holder_basic

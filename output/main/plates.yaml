@@ -26,7 +26,7 @@ files:
     - name: Power
       filament: 1
     printed_pieces: 5
-    notes: Print both shells and all button inserts in the production orientation.
+    notes: Both shells and three button inserts.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth
@@ -47,7 +47,7 @@ files:
     - name: Power
       filament: 1
     printed_pieces: 5
-    notes: Print both shells and all button inserts in the production orientation.
+    notes: Both shells and three button inserts.
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth
@@ -68,7 +68,7 @@ files:
     - name: Power
       filament: 1
     printed_pieces: 5
-    notes: Print both shells and all button inserts in the production orientation.
+    notes: Both shells and three button inserts.
   - plate: 4
     catalogue_plate: 4
     part_id: oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth
@@ -89,31 +89,9 @@ files:
     - name: Power
       filament: 1
     printed_pieces: 5
-    notes: Print both shells and all button inserts in the production orientation.
+    notes: Both shells and three button inserts.
 makerworld:
-  category: null
-  license: null
   design_type: Original
-  design_credits: null
-  original_model_url: null
-  assembly: null
-  hardware: null
-  category_browser_url: https://makerworld.com/en/3d-models
-  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
-  field_inputs:
-    category: single_category_choice
-    license: license_permission_choices
-    design_type: upload_type_choice
-    design_credits: description_text
-    original_model_url: source_link_for_remix
-    printer: 3mf_profile
-    nozzle_diameter_mm: 3mf_profile
-    material: 3mf_profile
-    print_settings: 3mf_profile
-    profile_name: text
-    profile_description: text
-    assembly: description_text
-    hardware: description_text
   model_name: OOBB phone holders
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -122,9 +100,6 @@ makerworld:
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
     colour: '#000000'
-  material: PLA
-  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-  filament_colour: '#000000'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -134,6 +109,7 @@ makerworld:
     infill_pattern: tri-hexagon
     supports_enabled: true
     support_type: tree(auto)
+  material: PLA
   print_profiles:
   - file: working.3mf
     name: OOBB phone holders · 1–4
@@ -141,7 +117,6 @@ makerworld:
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
-description: OOBB phone holders
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
@@ -154,26 +129,26 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6938360
+    gcode_bytes: 6938388
     warnings: ''
   - plate: 2
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6501288
+    gcode_bytes: 6502083
     warnings: ''
   - plate: 3
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6804775
+    gcode_bytes: 6805073
     warnings: ''
   - plate: 4
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 8229617
+    gcode_bytes: 8230132
     warnings: ''

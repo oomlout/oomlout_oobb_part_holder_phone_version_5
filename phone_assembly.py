@@ -16,12 +16,11 @@ import trimesh
 import yaml
 
 from phone_cad import export_scad
-from phone_catalogue import ROOT, records, write_file
+from phone_catalogue import PROJECT_URL, ROOT, records, viewer_url, write_file
 from presentation import assembly_booklet, assembly_viewer
 
 ASSETS = ROOT / "source_file/assembly"
 STUDIO = ROOT / "presentation"
-LIBRARY_URL = "https://github.com/oomlout/oomlout_oobb_version_5"
 
 
 def get_printed_pieces(**kwargs):
@@ -196,9 +195,13 @@ def presentation_sheet(**kwargs):
             sheet.paste(image, (320 + 640 * column - image.width // 2, 328 - image.height // 2), image)
         draw.text((28 + 640 * column, 594), label, fill="#293838", font=ImageFont.load_default(size=23))
     draw.text((28, 22), title, fill="#203535", font=ImageFont.load_default(size=32))
+    return sheet
+
+
+def write_png(path, image):
     buffer = io.BytesIO()
-    sheet.save(buffer, format="PNG")
-    return buffer.getvalue()
+    image.save(buffer, format="PNG")
+    write_file(path, buffer.getvalue())
 
 
 def build(**kwargs):
@@ -233,7 +236,7 @@ def build(**kwargs):
         "cover_title": title,
         "cover_subtitle": f"{part['width']} × {part['height']} OOBB grid / {part['depth']} mm assembled",
         "project_name": ROOT.name,
-        "project_url": LIBRARY_URL,
+        "project_url": PROJECT_URL,
         "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
         "logo_symbol_subpaths": 3,
         "details_title": "Print and assembly",
@@ -245,7 +248,6 @@ def build(**kwargs):
         "summary_view": "book_cover",
         "signature_pages": 4,
         "summary_step": True,
-        "viewer_start": "page-03",
         "viewer_layout": "a4-landscape-four-step",
     }
     data = {
@@ -263,19 +265,26 @@ def build(**kwargs):
     assembly_booklet.review_outputs(output=output, data=data)
     assembly_viewer.publish(output=output, data=data)
     assembly = folder / "assembly"
-    for name in ["assembly_instructions.pdf", "assembly_instructions.html", "assembly_manifest.json"]:
+    for name in ("assembly_instructions.pdf", "assembly_instructions.html", "assembly_manifest.json",
+                 "contact_sheet.png", "validation.json"):
         write_file(assembly / name, (output / name).read_bytes())
+    for step in steps:
+        card = Path("cards") / f"{step['key']}.png"
+        write_file(assembly / card, (output / card).read_bytes())
     buffer = io.StringIO(newline="")
     columns = ["key", "name", "quantity", "id", "md5", "md5_6_alpha", "short_url", "identity_source"]
     writer = csv.DictWriter(buffer, fieldnames=columns, extrasaction="ignore")
     writer.writeheader()
     writer.writerows(inventory.values())
     write_file(assembly / "parts.csv", buffer.getvalue())
-    write_file(folder / "3dpr_presentation.png", presentation_sheet(raw=raw, title=title))
+    sheet = presentation_sheet(raw=raw, title=title)
+    write_png(folder / "3dpr_presentation.png", sheet)
+    sheet.thumbnail((480, 480), Image.Resampling.LANCZOS)
+    write_png(folder / "studio_thumbnail.png", sheet)
     sequence = "\n".join(f"{step['number']}. {step['action']}" for step in steps)
     text = f"""# Assemble the {title}
 
-[Offline illustrated viewer](assembly_instructions.html) · [Printable A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)
+[Open assembly viewer]({viewer_url(folder)}) · [Printable A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)
 
 ![Assembled and exploded {title}](../3dpr_presentation.png)
 

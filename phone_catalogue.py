@@ -7,11 +7,21 @@ from tempfile import NamedTemporaryFile
 import yaml
 
 ROOT = Path(__file__).resolve().parent
+PROJECT_URL = "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5"
+VIEWER_ROOT = "https://oomlout.github.io/oomlout_oobb_part_holder_phone_version_5/parts"
+
+
+def viewer_url(folder):
+    return f"{VIEWER_ROOT}/{folder.name}/assembly/assembly_instructions.html"
 
 
 def cli_options(**kwargs):
+    kwargs.setdefault("with_slice", False)
     parser = argparse.ArgumentParser(description="Build the OOBB phone holders")
     parser.add_argument("--filter", default="", help="Substring of the full OOMP ID")
+    if kwargs["with_slice"]:
+        parser.add_argument("--slice", action="store_true", dest="slice_profiles",
+                            help="Validate the editable 3MFs in Bambu Studio")
     return vars(parser.parse_args())
 
 

@@ -1,6 +1,6 @@
 # Assemble the iPhone 6s Plus holder
 
-[Offline illustrated viewer](assembly_instructions.html) · [Printable A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_phone_version_5/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/assembly/assembly_instructions.html) · [Printable A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)
 
 ![Assembled and exploded iPhone 6s Plus holder](../3dpr_presentation.png)
 
