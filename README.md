@@ -19,6 +19,10 @@ This is an AI-generated coding project. The generated print files are included s
 
 Each print layout contains a rear shell, a front bezel and three button inserts. Each assembly uses four M3 × 12 mm countersunk screws and four M3 hex nuts. The phone and mounting support are supplied separately.
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](output/main/working.3mf) · [Plate descriptions](output/main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 Choose the exact phone model before printing. The two 10 × 6 holders have different button and camera geometry. Each booklet shows its own printed pieces, handset and hardware. Physical fit has yet to be tested.

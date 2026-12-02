@@ -42,7 +42,7 @@
     "summary_view": "book_cover",
     "signature_pages": 4,
     "summary_step": true,
-    "viewer_start": "page-03",
+    "viewer_start": "page-04",
     "viewer_layout": "a4-landscape-four-step"
   },
   "parts": {
@@ -309,6 +309,9 @@
       "kind": "details"
     },
     {
+      "kind": "parts"
+    },
+    {
       "kind": "instructions",
       "group": 0
     },
@@ -321,10 +324,9 @@
       "number": 6
     },
     {
-      "kind": "spacer"
-    },
-    {
-      "kind": "parts"
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
       "kind": "back"

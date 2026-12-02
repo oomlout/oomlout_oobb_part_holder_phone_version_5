@@ -1,0 +1,95 @@
+project: iPhone 6
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 4fa7e34e26775373f617ca5a28c5f7246f59050f7bbdc006bfef34945a46a754
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth
+    name: iPhone 6
+    source_stls:
+    - parts/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth/3dpr.stl
+    source_sha256:
+    - 6e8b538a785eee3dbcb255c6456ec8676e181f7313cb798e97254ce12e1f0085
+    objects:
+    - name: Rear shell
+      filament: 1
+    - name: Front shell
+      filament: 1
+    - name: Volume Up
+      filament: 1
+    - name: Volume Down
+      filament: 1
+    - name: Power
+      filament: 1
+    printed_pieces: 5
+    notes: Print both shells and all button inserts in the production orientation.
+makerworld:
+  category: null
+  license: null
+  design_type: Original
+  design_credits: null
+  original_model_url: null
+  assembly: null
+  hardware: null
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: iPhone 6
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: iPhone 6 · 1
+    description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: part
+description: Print both shells and all button inserts in the production orientation.
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 4fa7e34e26775373f617ca5a28c5f7246f59050f7bbdc006bfef34945a46a754
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6502066
+    warnings: ''

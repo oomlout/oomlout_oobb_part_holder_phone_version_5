@@ -305,6 +305,10 @@ bip_39_3_word_underscore: humble_foam_because
 
 Print one copy of the [five-piece layout](3dpr.stl) at 100%. Use four M3 × 12 mm countersunk screws and four M3 hex nuts. [Assembly inventory](assembly/parts.csv)
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](../../output/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_main/working.3mf) · [Plate descriptions](../../output/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 Seat the nuts in the rear shell, place the inserts in their channels and fit the phone screen-up. Lower the bezel and fasten it from the front. Physical fit has yet to be tested.
