@@ -112,6 +112,27 @@ oobb_type: holder_basic
 phone_id: phone_ios_iphone_6_64_gb_gold_color_apple_a1586
 phone_model: phone_ios_iphone_6
 prepare_print: true
+printed_pieces:
+- index: 1
+  name: Rear shell
+  role: rear
+  step: 1
+- index: 2
+  name: Front bezel
+  role: front
+  step: 4
+- index: 3
+  name: Volume up insert
+  role: volume_up
+  step: 2
+- index: 4
+  name: Volume down insert
+  role: volume_down
+  step: 2
+- index: 5
+  name: Power insert
+  role: power
+  step: 2
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -230,12 +251,15 @@ name_no_class: Oobb Part Phone Ios Iphone 6 Phone Model 10 Width 6 Height 12 Dep
 name_no_type: Oobb Part Phone Ios Iphone 6 Phone Model 10 Width 6 Height 12 Depth
 name_no_size: Oobb Part Phone Ios Iphone 6 Phone Model 10 Width 6 Height 12 Depth
 md5: ac4f7e6d24d89dbc2a35b8685ad2c23e
+md5_6_alpha: 6q1dqk
+md5_6_alpha_upper: 6Q1DQK
+md5_6_alpha_legacy: 6q1dq
+bip_39_4_word_space: proof know opera endless
+bip_39_4_word_underscore: proof_know_opera_endless
 md5_5: ac4f7
 md5_5_upper: AC4F7
 md5_6: ac4f7e
 md5_6_upper: AC4F7E
-md5_6_alpha: 6q1dq
-md5_6_alpha_upper: 6Q1DQ
 md5_10: ac4f7e6d24
 md5_10_upper: AC4F7E6D24
 bip_39_full_array:
@@ -268,3 +292,9 @@ bip_39_3_word_array:
 bip_39_3_word_space: proof know opera
 bip_39_3_word_no_space: proofknowopera
 bip_39_3_word_underscore: proof_know_opera
+bip_39_4_word_array:
+- proof
+- know
+- opera
+- endless
+bip_39_4_word_no_space: proofknowoperaendless

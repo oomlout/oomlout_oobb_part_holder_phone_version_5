@@ -1,0 +1,21 @@
+parent: oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth
+index: 4
+role: volume_down
+name: Volume down insert
+folder: part_4
+step: 2
+links:
+  a: https://oom.lt/a/4bsxsv_4
+  bip: https://oom.lt/bip/humble_foam_because_shock_4
+  md5: https://oom.lt/md5/6eeb40_4
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_4
+plate: 1
+layout_offset_mm:
+- 104.5
+- 22.0
+- -0.0
+stl_sha256: 94470a1f09f7f7d6f510d2095a76788dd12316155f43fba26983bc2676b30aad
+scad_sha256: c7560a11e169bf2a6e15bda7fff02be49564e56a8d3a82b759f40b8dc14ad943
+preview_sha256: 9633c2b10282355d83eb395474afdbd4965fd38a535f3d05f3d1775fd171804c
+usage: Use one for the iPhone 6s Plus holder. The complete plate already includes
+  it.

@@ -1,4 +1,39 @@
 {
+  "source_hashes": {
+    "working_populate.py": "14a95f7e61fa8d97a3ee64c238eb0854a77f751276a3a041d1cc62c264f718e3",
+    "working_oomp_populate.py": "50d432d764d2c252e0cbf94045d990e3c30ed867dc8457b8d7fe678fa47fa21e",
+    "working_oomp.py": "bb311511c78fa93d8baf6eb28bb3ec4e8012258703e23352fc999e3b2c2db182",
+    "working_scad.py": "2c6a9e6116a6b685622a9df6d8dc1543fbe0111baca319a6587a950f1bf85a8f",
+    "working_scad_holder_basic.py": "e98631127bc0cb2821157161311aafd5cd9f8beb2b3e35bbbd36620af5679d61",
+    "working_3mf.py": "05a72d4b7e162d98695148214facace1330e5bc3fbbb74363835646363881140",
+    "phone_assembly.py": "0ec97569d85ca8a1b600ac45de1fc02c238c587738c84358533d673b61a612fb",
+    "phone_cad.py": "3d942db8fb26282a80bdf7b31d708a3256b57a7563f33c01ff7ae0da49cb7f1e",
+    "phone_catalogue.py": "b0057c935aadb60463be7e463c5bffd13ee2a5f2df7a90f906364c69b50a7a35",
+    "working_printed_pieces.py": "f328f641ec66866524e99db3796042ac84792d81d238743495af32ac6b2e7ed6",
+    "working_pieces.py": "99153527a623202738410936650e0e85c33f3aee53d14d3e80a18d7bd1029ef8",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "config/part_details/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/working.yaml": "40ac021365600f456a7e6a44c2949c7fa769f5d0233ce74e1e924e3fad75d451",
+    "parts_source/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/working.yaml": "453a6ffe4ca53c71a22fa2b16f560d4e5430b38e4501718084f5eb0d05f4c15c",
+    "presentation/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "presentation/assembly_book_sheets.py": "ff36d760000169882bcb188530487438b4a36861bfc907051a72f3f76759284b",
+    "presentation/assembly_booklet.py": "b7d54fb1db84909563ac3146d617533d131916a3e877ed9d711c45742766b93c",
+    "presentation/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "presentation/assembly_viewer.py": "241473d24a1a1a589a09f52e0e0a72da1c607ca7c71a8d5105324f095543dae9",
+    "presentation/render_phone.py": "ac1b623e9f329b87d65b6efd15a5374e764e89fe9a335253b456882b85fa173a",
+    "presentation/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "source_file/assembly/m3_countersunk_12.stl": "5d0fb2db574a50d2b1a46962ed2a1564c3589680b1d69482f26b74f427b13b0a",
+    "source_file/assembly/m3_nut.stl": "a93915fca86e5563a53a9c72b0c3b9dd349bea4ce7e6895ab44b208594013361",
+    "source_file/assembly/oomlout-LOGO-unshaded-vector.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "source_file/assembly/phone_body.scad.j2": "cae18cce7a7806583af74021fb5ccdb0a6fa7c6103533df178e4483507062e25",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/3dpr.stl": "eeb5a3f28deddf745a903a0319532f4247e1cc13a8a99a756d7f49bc765df8a5",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/3dpr.scad": "52f424ec96a0fd6236165ea2166a291b6f6e6d5d0178b51f565bb3b63e8222fd",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/assembled.scad": "03ec6a21de5e9e2ff1b6b65428036669ec73edad0a1e9bfe953eded8e1b77dca",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/working.yaml": "244c28e4fae39164df382ee6fa3af1efca393a5eea1a93eeb9dbf4faafd67f2d",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/thing.yaml": "d680a2d8b392fd013d15ad076c4db82c01a275cdbd2291b600c8a8d4a4069d2d",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/pieces.json": "141ddda85e91aff7328cdf03e27661db9280e24ee5e83c981f1a65312fb69533",
+    "parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/working.3mf": "8fd2f29f07a20f9d999115642da2071d96a4fd58aa55aaaa927eed7abfa0e9d2"
+  },
   "configuration_title": "iPhone 6s Plus holder",
   "style": {
     "border": "000000",
@@ -24,12 +59,15 @@
     "cover_title": "iPhone 6s Plus holder",
     "cover_subtitle": "12 \u00d7 7 OOBB grid / 12 mm assembled",
     "project_name": "oomlout_oobb_part_holder_phone_version_5",
+    "viewer_url": "https://oomlout.github.io/oomlout_oobb_part_holder_phone_version_5/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/assembly/assembly_instructions.html",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "parts_title": "Parts",
     "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5",
     "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
     "details_title": "Print and assembly",
     "details": [
-      "Print one copy of 3dpr.stl. Both shells and all three loose button inserts are already oriented for printing.",
+      "Print one copy of the five-piece layout. The three inserts run up the right column in order from volume up to volume down to power.",
       "Press four M3 nuts into the hexagonal pockets on the underside of the rear shell. Support the nuts as you turn the shell pocket-side up.",
       "Lay the two volume inserts and the opposing power insert into their side channels. Match each retaining flange to its recess and check that the stems slide.",
       "Lower the bare iPhone 6s Plus screen-up into the rear shell. Align the camera with the rear opening and the Lightning port with the end cutout.",
@@ -46,24 +84,100 @@
     "viewer_start": "page-01"
   },
   "parts": {
+    "rear": {
+      "name": "Rear shell",
+      "quantity": 1,
+      "key": "rear",
+      "step": 1,
+      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_1",
+      "index": 1,
+      "md5_6_alpha": "4bsxsv_1",
+      "short_url": "https://oom.lt/a/4bsxsv_1",
+      "short_label": "oom.lt/a/4bsxsv_1",
+      "links": {
+        "a": "https://oom.lt/a/4bsxsv_1",
+        "bip": "https://oom.lt/bip/humble_foam_because_shock_1",
+        "md5": "https://oom.lt/md5/6eeb40_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_1",
+      "plate": 1
+    },
     "front": {
       "name": "Front bezel",
       "quantity": 1,
       "key": "front",
-      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__front",
-      "identity_source": "Printed in this holder layout"
+      "step": 4,
+      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_2",
+      "index": 2,
+      "md5_6_alpha": "4bsxsv_2",
+      "short_url": "https://oom.lt/a/4bsxsv_2",
+      "short_label": "oom.lt/a/4bsxsv_2",
+      "links": {
+        "a": "https://oom.lt/a/4bsxsv_2",
+        "bip": "https://oom.lt/bip/humble_foam_because_shock_2",
+        "md5": "https://oom.lt/md5/6eeb40_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_2",
+      "plate": 1
     },
-    "nut": {
-      "catalogue": "oomlout_oomp_version_1_messy",
-      "id": "hardware_nut_m3",
-      "name": "M3 hex nut",
-      "quantity": 4,
-      "key": "nut",
-      "md5": "632d2f1cf592d38bafebf6dcced02499",
-      "md5_6_alpha": "3vb5b",
-      "short_label": "oom.lt/a/3vb5b",
-      "short_url": "https://oom.lt/a/3vb5b",
-      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
+    "volume_up": {
+      "name": "Volume up insert",
+      "quantity": 1,
+      "key": "volume_up",
+      "step": 2,
+      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_3",
+      "index": 3,
+      "md5_6_alpha": "4bsxsv_3",
+      "short_url": "https://oom.lt/a/4bsxsv_3",
+      "short_label": "oom.lt/a/4bsxsv_3",
+      "links": {
+        "a": "https://oom.lt/a/4bsxsv_3",
+        "bip": "https://oom.lt/bip/humble_foam_because_shock_3",
+        "md5": "https://oom.lt/md5/6eeb40_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_3",
+      "plate": 1
+    },
+    "volume_down": {
+      "name": "Volume down insert",
+      "quantity": 1,
+      "key": "volume_down",
+      "step": 2,
+      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_4",
+      "index": 4,
+      "md5_6_alpha": "4bsxsv_4",
+      "short_url": "https://oom.lt/a/4bsxsv_4",
+      "short_label": "oom.lt/a/4bsxsv_4",
+      "links": {
+        "a": "https://oom.lt/a/4bsxsv_4",
+        "bip": "https://oom.lt/bip/humble_foam_because_shock_4",
+        "md5": "https://oom.lt/md5/6eeb40_4",
+        "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_4",
+      "plate": 1
+    },
+    "power": {
+      "name": "Power insert",
+      "quantity": 1,
+      "key": "power",
+      "step": 2,
+      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_5",
+      "index": 5,
+      "md5_6_alpha": "4bsxsv_5",
+      "short_url": "https://oom.lt/a/4bsxsv_5",
+      "short_label": "oom.lt/a/4bsxsv_5",
+      "links": {
+        "a": "https://oom.lt/a/4bsxsv_5",
+        "bip": "https://oom.lt/bip/humble_foam_because_shock_5",
+        "md5": "https://oom.lt/md5/6eeb40_5",
+        "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_5"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_5",
+      "plate": 1
     },
     "phone": {
       "catalogue": "oomp_phone_version_5",
@@ -71,25 +185,25 @@
       "name": "iPhone 6s Plus",
       "quantity": 1,
       "key": "phone",
+      "step": 3,
       "md5": "f903e942a4d3fab59f7ce5aade685541",
       "md5_6_alpha": "9ps6h",
       "short_label": "oom.lt/a/9ps6h",
       "short_url": "https://oom.lt/a/9ps6h",
-      "identity_source": "Sibling checkout: oomp_phone_version_5/parts/phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687/working.yaml"
+      "identity_source": "https://github.com/oomlout/oomp_phone_version_5/tree/main/parts/phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687"
     },
-    "power": {
-      "name": "Power insert",
-      "quantity": 1,
-      "key": "power",
-      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__power",
-      "identity_source": "Printed in this holder layout"
-    },
-    "rear": {
-      "name": "Rear shell",
-      "quantity": 1,
-      "key": "rear",
-      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__rear",
-      "identity_source": "Printed in this holder layout"
+    "nut": {
+      "catalogue": "oomlout_oomp_version_1_messy",
+      "id": "hardware_nut_m3",
+      "name": "M3 hex nut",
+      "quantity": 4,
+      "key": "nut",
+      "step": 1,
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_label": "oom.lt/a/3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b",
+      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
     },
     "screw": {
       "catalogue": "oomp_hardware_screw_version_5",
@@ -97,25 +211,12 @@
       "name": "M3 \u00d7 12 countersunk hex screw",
       "quantity": 4,
       "key": "screw",
+      "step": 5,
       "md5": "2c6fb230ab08b4e2319686abe673d7e1",
       "md5_6_alpha": "1qf1u",
       "short_label": "oom.lt/a/1qf1u",
       "short_url": "https://oom.lt/a/1qf1u",
       "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length"
-    },
-    "volume_down": {
-      "name": "Volume down insert",
-      "quantity": 1,
-      "key": "volume_down",
-      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__volume_down",
-      "identity_source": "Printed in this holder layout"
-    },
-    "volume_up": {
-      "name": "Volume up insert",
-      "quantity": 1,
-      "key": "volume_up",
-      "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__volume_up",
-      "identity_source": "Printed in this holder layout"
     }
   },
   "steps": [
@@ -227,48 +328,122 @@
   "summary_inventory": {
     "printed": [
       {
-        "name": "Front bezel",
-        "quantity": 1,
-        "key": "front",
-        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__front",
-        "identity_source": "Printed in this holder layout"
-      },
-      {
-        "name": "Power insert",
-        "quantity": 1,
-        "key": "power",
-        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__power",
-        "identity_source": "Printed in this holder layout"
-      },
-      {
         "name": "Rear shell",
         "quantity": 1,
         "key": "rear",
-        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__rear",
-        "identity_source": "Printed in this holder layout"
+        "step": 1,
+        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_1",
+        "index": 1,
+        "md5_6_alpha": "4bsxsv_1",
+        "short_url": "https://oom.lt/a/4bsxsv_1",
+        "short_label": "oom.lt/a/4bsxsv_1",
+        "links": {
+          "a": "https://oom.lt/a/4bsxsv_1",
+          "bip": "https://oom.lt/bip/humble_foam_because_shock_1",
+          "md5": "https://oom.lt/md5/6eeb40_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_1",
+        "plate": 1
       },
       {
-        "name": "Volume down insert",
+        "name": "Front bezel",
         "quantity": 1,
-        "key": "volume_down",
-        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__volume_down",
-        "identity_source": "Printed in this holder layout"
+        "key": "front",
+        "step": 4,
+        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_2",
+        "index": 2,
+        "md5_6_alpha": "4bsxsv_2",
+        "short_url": "https://oom.lt/a/4bsxsv_2",
+        "short_label": "oom.lt/a/4bsxsv_2",
+        "links": {
+          "a": "https://oom.lt/a/4bsxsv_2",
+          "bip": "https://oom.lt/bip/humble_foam_because_shock_2",
+          "md5": "https://oom.lt/md5/6eeb40_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_2",
+        "plate": 1
       },
       {
         "name": "Volume up insert",
         "quantity": 1,
         "key": "volume_up",
-        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth__volume_up",
-        "identity_source": "Printed in this holder layout"
+        "step": 2,
+        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_3",
+        "index": 3,
+        "md5_6_alpha": "4bsxsv_3",
+        "short_url": "https://oom.lt/a/4bsxsv_3",
+        "short_label": "oom.lt/a/4bsxsv_3",
+        "links": {
+          "a": "https://oom.lt/a/4bsxsv_3",
+          "bip": "https://oom.lt/bip/humble_foam_because_shock_3",
+          "md5": "https://oom.lt/md5/6eeb40_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_3",
+        "plate": 1
+      },
+      {
+        "name": "Volume down insert",
+        "quantity": 1,
+        "key": "volume_down",
+        "step": 2,
+        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_4",
+        "index": 4,
+        "md5_6_alpha": "4bsxsv_4",
+        "short_url": "https://oom.lt/a/4bsxsv_4",
+        "short_label": "oom.lt/a/4bsxsv_4",
+        "links": {
+          "a": "https://oom.lt/a/4bsxsv_4",
+          "bip": "https://oom.lt/bip/humble_foam_because_shock_4",
+          "md5": "https://oom.lt/md5/6eeb40_4",
+          "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_4",
+        "plate": 1
+      },
+      {
+        "name": "Power insert",
+        "quantity": 1,
+        "key": "power",
+        "step": 2,
+        "id": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_5",
+        "index": 5,
+        "md5_6_alpha": "4bsxsv_5",
+        "short_url": "https://oom.lt/a/4bsxsv_5",
+        "short_label": "oom.lt/a/4bsxsv_5",
+        "links": {
+          "a": "https://oom.lt/a/4bsxsv_5",
+          "bip": "https://oom.lt/bip/humble_foam_because_shock_5",
+          "md5": "https://oom.lt/md5/6eeb40_5",
+          "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_5"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_phone_version_5/tree/main/parts/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth/part_5",
+        "plate": 1
       }
     ],
     "hardware": [
+      {
+        "catalogue": "oomp_phone_version_5",
+        "id": "phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687",
+        "name": "iPhone 6s Plus",
+        "quantity": 1,
+        "key": "phone",
+        "step": 3,
+        "md5": "f903e942a4d3fab59f7ce5aade685541",
+        "md5_6_alpha": "9ps6h",
+        "short_label": "oom.lt/a/9ps6h",
+        "short_url": "https://oom.lt/a/9ps6h",
+        "identity_source": "https://github.com/oomlout/oomp_phone_version_5/tree/main/parts/phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687"
+      },
       {
         "catalogue": "oomlout_oomp_version_1_messy",
         "id": "hardware_nut_m3",
         "name": "M3 hex nut",
         "quantity": 4,
         "key": "nut",
+        "step": 1,
         "md5": "632d2f1cf592d38bafebf6dcced02499",
         "md5_6_alpha": "3vb5b",
         "short_label": "oom.lt/a/3vb5b",
@@ -276,23 +451,12 @@
         "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
       },
       {
-        "catalogue": "oomp_phone_version_5",
-        "id": "phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687",
-        "name": "iPhone 6s Plus",
-        "quantity": 1,
-        "key": "phone",
-        "md5": "f903e942a4d3fab59f7ce5aade685541",
-        "md5_6_alpha": "9ps6h",
-        "short_label": "oom.lt/a/9ps6h",
-        "short_url": "https://oom.lt/a/9ps6h",
-        "identity_source": "Sibling checkout: oomp_phone_version_5/parts/phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687/working.yaml"
-      },
-      {
         "catalogue": "oomp_hardware_screw_version_5",
         "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
         "name": "M3 \u00d7 12 countersunk hex screw",
         "quantity": 4,
         "key": "screw",
+        "step": 5,
         "md5": "2c6fb230ab08b4e2319686abe673d7e1",
         "md5_6_alpha": "1qf1u",
         "short_label": "oom.lt/a/1qf1u",

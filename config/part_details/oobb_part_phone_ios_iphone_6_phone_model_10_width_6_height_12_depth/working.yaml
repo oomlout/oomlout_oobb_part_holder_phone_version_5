@@ -1,0 +1,29 @@
+id: oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth
+model:
+  phone_model: phone_ios_iphone_6
+  display_name: iPhone 6
+  phone_id: phone_ios_iphone_6_64_gb_gold_color_apple_a1586
+  width: '10'
+  height: '6'
+  depth: '12'
+printed_pieces:
+- index: 1
+  role: rear
+  name: Rear shell
+  step: 1
+- index: 2
+  role: front
+  name: Front bezel
+  step: 4
+- index: 3
+  role: volume_up
+  name: Volume up insert
+  step: 2
+- index: 4
+  role: volume_down
+  name: Volume down insert
+  step: 2
+- index: 5
+  role: power
+  name: Power insert
+  step: 2

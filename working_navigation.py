@@ -6,12 +6,17 @@ import re
 import sys
 import yaml
 
-from phone_catalogue import ROOT, records, viewer_url, write_file
+from phone_catalogue import PROJECT_URL, ROOT, records, viewer_url, write_file
 
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
 from print_project_readmes import render_part_print_summary
 
 NAV = ROOT / "navigation_oobb/oobb/part"
+
+
+def offline_url(folder):
+    raw = PROJECT_URL.replace("github.com", "raw.githubusercontent.com")
+    return f"{raw}/main/parts/{folder.name}/assembly/assembly_instructions.html"
 
 
 def write_readme(**kwargs):
@@ -43,9 +48,18 @@ def write_part_page(**kwargs):
     design_note = part.get("design_note", "")
     print_summary = render_part_print_summary(folder, folder, ROOT)
     manifest = json.loads((folder / "assembly/assembly_manifest.json").read_bytes())
+    parts = manifest["parts"]
+    downloads = ["| Print | Component | Files | Step |", "| --- | --- | --- | ---: |"]
+    for role in manifest["printed_keys"]:
+        piece = parts[role]
+        leaf = f"part_{piece['index']}"
+        downloads.append(f"| P{piece['index']} | [{piece['name']}]({leaf}/) | [STL]({leaf}/3dpr.stl) · "
+                         f"[OpenSCAD]({leaf}/3dpr.scad) | {piece['step']} |")
+    table = "\n".join(downloads)
     instructions = []
     for step in manifest["steps"]:
         instructions.append(f"**{step['number']}. {step['title']}**\n\n{step['action']}")
+        instructions.append(" · ".join(f"[{parts[key]['name']}]({parts[key]['identity_source']})" for key in step["add"]))
         card = f"assembly/cards/{step['key']}.png"
         if (folder / card).is_file():
             instructions.append(f"[![{step['title']}]({card})]({card})")
@@ -56,7 +70,9 @@ AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
 
-A two-piece OOBB holder for the bare {part['display_name']}. The rear shell has a camera opening and captive nut pockets. The front bezel retains the phone and the three sliding button inserts.
+This five-piece holder fits around a bare {part['display_name']}. The rear shell has a camera opening and captive nut pockets. The front bezel retains the phone and the three sliding button inserts.
+
+[Open viewer]({viewer_url(folder)}) · [Offline HTML]({offline_url(folder)}) · [A4 booklet](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
 
 ![Assembled and exploded {title}](3dpr_presentation.png)
 
@@ -68,11 +84,15 @@ A two-piece OOBB holder for the bare {part['display_name']}. The rear shell has 
 
 {design_note}
 
-[OOMP metadata](working.yaml) · [Browse models]({relative(NAV, folder)})
+[OOMP metadata](working.yaml) · [Browse models]({relative(NAV, folder)}) · [Rebuild notes](README_AI.md)
 
 ## Parts
 
 Print one five-piece layout at 100%. Use four M3 × 12 mm countersunk screws and four M3 hex nuts. [Production STL](3dpr.stl) · [Assembly inventory](assembly/parts.csv)
+
+For a replacement, choose one piece below. Keep the inserts in order from the bottom of the right column to the top.
+
+{table}
 
 {print_summary}
 
@@ -85,6 +105,12 @@ Keep the two volume inserts in their print order. The power insert is the third 
 {sequence}
 """
     write_readme(path=folder / "README.md", content=text)
+    notes = [f"# Rebuild the {title}", "", f"[Model definition](../../config/part_details/{folder.name}/working.yaml) · "
+             f"[Example handset]({parts['phone']['identity_source']})", "",
+             "Compare the [five numbered prints](pieces.json) with the [plate index](plates.yaml). "
+             "Check the [assembly manifest](assembly/assembly_manifest.json) for seated handset overlap and first use of each insert.",
+             "", "See the [release procedure](../../README_AI.md)."]
+    write_readme(path=folder / "README_AI.md", content="\n".join(notes))
 
 
 def main(**kwargs):
@@ -134,7 +160,8 @@ def main(**kwargs):
         name = part["display_name"]
         thumbnail = "studio_thumbnail.png" if (folder / "studio_thumbnail.png").is_file() else "3dpr_presentation.png"
         rows.append(f"| [![{name} holder]({url}{thumbnail})]({url}) | [{name}]({url}) · {part['width']} × {part['height']} grid | "
-                    f"[Open viewer]({viewer_url(folder)}) | [PDF]({url}assembly/assembly_instructions.pdf) |")
+                    f"[Open viewer]({viewer_url(folder)}) · [Offline HTML]({offline_url(folder)}) | "
+                    f"[PDF]({url}assembly/assembly_instructions.pdf) · [CSV]({url}assembly/parts.csv) · [3MF]({url}working.3mf) |")
     versions = "\n".join(rows)
     print_section = ""
     if (ROOT / "output/main/README.md").is_file():
@@ -151,6 +178,8 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 AI-generated CAD images and instructions. Errors possible.
 
+[Choose a model](#assembly) · [Complete print projects](output/main/) · [Rebuild notes](README_AI.md)
+
 [![Assembled and exploded {record['display_name']} holder]({example_url}3dpr_presentation.png)]({example_url})
 
 ## Details
@@ -165,7 +194,7 @@ Each print layout contains a rear shell, a front bezel and three button inserts.
 
 Choose the guide for your exact phone model. The two 10 × 6 holders have different button and camera geometry.
 
-| Holder | Phone and grid | Assembly viewer | Booklet |
+| Holder | Phone and grid | Assembly viewer | Files |
 | --- | --- | --- | --- |
 {versions}
 """

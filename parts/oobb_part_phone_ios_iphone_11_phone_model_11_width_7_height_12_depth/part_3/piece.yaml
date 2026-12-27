@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+index: 3
+role: volume_up
+name: Volume up insert
+folder: part_3
+step: 2
+links:
+  a: https://oom.lt/a/3v4pmb_3
+  bip: https://oom.lt/bip/glide_gospel_orphan_orbit_3
+  md5: https://oom.lt/md5/630c9a_3
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_3
+plate: 1
+layout_offset_mm:
+- 97.0
+- 0.0
+- -0.0
+stl_sha256: 16922d9ec32ec968c5e20d539ea06651c368b60855f3d113a72141615d9463dc
+scad_sha256: f31efe55b71b946328ae84a874894132dd65ede5b642bc8b768de93324356aa2
+preview_sha256: 3bfa13c7226ed11b72f1707581fe2443a94f6917b60f1f7c437f6f901432f3d0
+usage: Use one for the iPhone 11 holder. The complete plate already includes it.

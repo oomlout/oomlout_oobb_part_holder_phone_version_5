@@ -1,0 +1,122 @@
+[
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear shell",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/6q1dqk_1",
+      "bip": "https://oom.lt/bip/proof_know_opera_endless_1",
+      "md5": "https://oom.lt/md5/ac4f7e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_1"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      -50.5,
+      -0.0
+    ],
+    "stl_sha256": "66838b07d53a81a33b2266ef534b11a341b33cb0346fc95ab5c36e226ba6d279",
+    "scad_sha256": "939480548d8ea55d8c9dded02972ad844b9a6207dcc4bf7ad863fc26ca816b68",
+    "preview_sha256": "772020b354ac6c052077e24c8283e0dc2c38c523dd63a890c086c0184d6c114f",
+    "usage": "Use one for the iPhone 6 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth",
+    "index": 2,
+    "role": "front",
+    "name": "Front bezel",
+    "folder": "part_2",
+    "step": 4,
+    "links": {
+      "a": "https://oom.lt/a/6q1dqk_2",
+      "bip": "https://oom.lt/bip/proof_know_opera_endless_2",
+      "md5": "https://oom.lt/md5/ac4f7e_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_2"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      50.5,
+      -0.0
+    ],
+    "stl_sha256": "f42d4dea9ce4b305da82d03ad1cf4a30b0825cdeddfe2c189428367d4d6dafb4",
+    "scad_sha256": "bbecaecfb64c6d61ae65de6cb9b8e7e233798f41f67d6632941802ca759f0ad3",
+    "preview_sha256": "9008d030ae24295752444d88a6c4147a9a61b11c5e7744d6647072b31ff05fdb",
+    "usage": "Use one for the iPhone 6 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth",
+    "index": 3,
+    "role": "volume_up",
+    "name": "Volume up insert",
+    "folder": "part_3",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/6q1dqk_3",
+      "bip": "https://oom.lt/bip/proof_know_opera_endless_3",
+      "md5": "https://oom.lt/md5/ac4f7e_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_3"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      89.5,
+      0.0,
+      -0.0
+    ],
+    "stl_sha256": "493e45e812a8ba55a20456316097d74b54ce9ba603ed6667ec1388614c9ef0fe",
+    "scad_sha256": "9714745d347b428252b66190b00ae8996a2f11c2b91f65651d9aa8fdd6b122bf",
+    "preview_sha256": "33053ae66938a789d1ef8e75ce0ed16bf64c606f1e25d63365a95b18b592395a",
+    "usage": "Use one for the iPhone 6 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth",
+    "index": 4,
+    "role": "volume_down",
+    "name": "Volume down insert",
+    "folder": "part_4",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/6q1dqk_4",
+      "bip": "https://oom.lt/bip/proof_know_opera_endless_4",
+      "md5": "https://oom.lt/md5/ac4f7e_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_4"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      89.5,
+      22.0,
+      -0.0
+    ],
+    "stl_sha256": "a2c34d87e834999edd6e6c90aed53361bbdcf1edba41c8f853d1622868d15a46",
+    "scad_sha256": "5da120cd39f68008f125a37ac3f1a673e81bd39a48980a054beb8b85bf9a61a1",
+    "preview_sha256": "a30d7daad454275f1b65db78982916c6a140cd6b593d2fca8268fe9ce3b6e3ef",
+    "usage": "Use one for the iPhone 6 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth",
+    "index": 5,
+    "role": "power",
+    "name": "Power insert",
+    "folder": "part_5",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/6q1dqk_5",
+      "bip": "https://oom.lt/bip/proof_know_opera_endless_5",
+      "md5": "https://oom.lt/md5/ac4f7e_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_5"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      89.5,
+      44.0,
+      -0.0
+    ],
+    "stl_sha256": "f14a7aa7b8ceec0176b889672030cc7a45d2c2d27b58a09f42b387af34a2ccb6",
+    "scad_sha256": "2c9a588eccac68a29b854b59f16cced57a157a07e2c7f405d1938271d118ce9f",
+    "preview_sha256": "6b43f7301b741a7cebe3ee8891f1579df649dd9c5c96825b036c9c835ee3b106",
+    "usage": "Use one for the iPhone 6 holder. The complete plate already includes it."
+  }
+]

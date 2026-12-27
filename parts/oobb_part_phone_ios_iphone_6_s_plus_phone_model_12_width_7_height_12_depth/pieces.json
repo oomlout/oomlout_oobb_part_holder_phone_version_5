@@ -1,0 +1,122 @@
+[
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear shell",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/4bsxsv_1",
+      "bip": "https://oom.lt/bip/humble_foam_because_shock_1",
+      "md5": "https://oom.lt/md5/6eeb40_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_1"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      -58.0,
+      -0.0
+    ],
+    "stl_sha256": "fd2bf77825b4eb485d00aa5b9285da07cea5635d2fbf946cb92f7d88ee01458d",
+    "scad_sha256": "d21e846d462e9134287b61d78fcc61a9b693c751a65ac5387df03d2a0365bf4c",
+    "preview_sha256": "657c32b4c7212674f2d0190228943b743b61fd9aad3f89e3411f9ddd8a8fcb3f",
+    "usage": "Use one for the iPhone 6s Plus holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "index": 2,
+    "role": "front",
+    "name": "Front bezel",
+    "folder": "part_2",
+    "step": 4,
+    "links": {
+      "a": "https://oom.lt/a/4bsxsv_2",
+      "bip": "https://oom.lt/bip/humble_foam_because_shock_2",
+      "md5": "https://oom.lt/md5/6eeb40_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_2"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      58.0,
+      -0.0
+    ],
+    "stl_sha256": "d6e8c103af10078e1fbdab56a6f7afb41e5ee01d25c1c3378538a0e09aeed1b2",
+    "scad_sha256": "b675076df2bb8882fb2741b7e6047397b55c1c09515ba983692dff5a929d86df",
+    "preview_sha256": "11b3e0c4b634f32733676dc7fda18b324507ab5fe4b58ce9d4920d290e2385c3",
+    "usage": "Use one for the iPhone 6s Plus holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "index": 3,
+    "role": "volume_up",
+    "name": "Volume up insert",
+    "folder": "part_3",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/4bsxsv_3",
+      "bip": "https://oom.lt/bip/humble_foam_because_shock_3",
+      "md5": "https://oom.lt/md5/6eeb40_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_3"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      104.5,
+      0.0,
+      -0.0
+    ],
+    "stl_sha256": "dc058fe6321aef1a00e6b92195c845e14003b5d90c8030641cf8c04a31e07efd",
+    "scad_sha256": "bb7c74b67e5bdfe43080e0c3592f7fa2cecb0326299cd719613285d540b0e3fc",
+    "preview_sha256": "7f44301820065eb96b04f0d1cbb625410c5e01800dbc2bceaa2680c9b3e88172",
+    "usage": "Use one for the iPhone 6s Plus holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "index": 4,
+    "role": "volume_down",
+    "name": "Volume down insert",
+    "folder": "part_4",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/4bsxsv_4",
+      "bip": "https://oom.lt/bip/humble_foam_because_shock_4",
+      "md5": "https://oom.lt/md5/6eeb40_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_4"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      104.5,
+      22.0,
+      -0.0
+    ],
+    "stl_sha256": "94470a1f09f7f7d6f510d2095a76788dd12316155f43fba26983bc2676b30aad",
+    "scad_sha256": "c7560a11e169bf2a6e15bda7fff02be49564e56a8d3a82b759f40b8dc14ad943",
+    "preview_sha256": "9633c2b10282355d83eb395474afdbd4965fd38a535f3d05f3d1775fd171804c",
+    "usage": "Use one for the iPhone 6s Plus holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth",
+    "index": 5,
+    "role": "power",
+    "name": "Power insert",
+    "folder": "part_5",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/4bsxsv_5",
+      "bip": "https://oom.lt/bip/humble_foam_because_shock_5",
+      "md5": "https://oom.lt/md5/6eeb40_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_5"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      104.5,
+      44.0,
+      -0.0
+    ],
+    "stl_sha256": "191f0b4a7c3882fa4deaba6867403a80c23328c362369099d28846e1e40313fb",
+    "scad_sha256": "08208676e8188b012b715377234f249cee89b1ea4c83d5e0dc1b5cc33e2b1f81",
+    "preview_sha256": "2d53c0a561e18a2c907330183b696233fef483d22fc56ca8b90e3974f63cefde",
+    "usage": "Use one for the iPhone 6s Plus holder. The complete plate already includes it."
+  }
+]

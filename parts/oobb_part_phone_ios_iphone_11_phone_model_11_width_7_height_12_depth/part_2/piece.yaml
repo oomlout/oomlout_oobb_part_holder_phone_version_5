@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+index: 2
+role: front
+name: Front bezel
+folder: part_2
+step: 4
+links:
+  a: https://oom.lt/a/3v4pmb_2
+  bip: https://oom.lt/bip/glide_gospel_orphan_orbit_2
+  md5: https://oom.lt/md5/630c9a_2
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_2
+plate: 1
+layout_offset_mm:
+- 0.0
+- 58.0
+- -0.0
+stl_sha256: 13bb4c5378c808a2a9b618bb826208926e568af1ff2f96727046ecc7c7abd5e8
+scad_sha256: 6744777450939f957772e391b89006cdc8f0213c885c55ea1a765ecd60027ba3
+preview_sha256: 2be05e27e041d11be4a53696a353c3f418559292bbaaf1a76e1440ce13c91e03
+usage: Use one for the iPhone 11 holder. The complete plate already includes it.

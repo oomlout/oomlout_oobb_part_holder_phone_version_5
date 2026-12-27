@@ -1,0 +1,21 @@
+parent: oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth
+index: 1
+role: rear
+name: Rear shell
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/4bsxsv_1
+  bip: https://oom.lt/bip/humble_foam_because_shock_1
+  md5: https://oom.lt/md5/6eeb40_1
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_1
+plate: 1
+layout_offset_mm:
+- 0.0
+- -58.0
+- -0.0
+stl_sha256: fd2bf77825b4eb485d00aa5b9285da07cea5635d2fbf946cb92f7d88ee01458d
+scad_sha256: d21e846d462e9134287b61d78fcc61a9b693c751a65ac5387df03d2a0365bf4c
+preview_sha256: 657c32b4c7212674f2d0190228943b743b61fd9aad3f89e3411f9ddd8a8fcb3f
+usage: Use one for the iPhone 6s Plus holder. The complete plate already includes
+  it.

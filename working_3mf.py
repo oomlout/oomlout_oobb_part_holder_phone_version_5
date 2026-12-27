@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 import sys
 
-import trimesh
+from working_pieces import ordered_solids
 import yaml
 
 ROOT = Path(__file__).resolve().parent
@@ -20,14 +20,11 @@ def build_plates(**kwargs):
     kwargs.setdefault("filter", "")
     for folder, record in records(filter=kwargs["filter"]):
         source = folder / "3dpr.stl"
-        thing = yaml.safe_load((folder / "thing.yaml").read_bytes())["thing"]
+        thing = yaml.load((folder / "thing.yaml").read_bytes(), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))["thing"]
         buttons = thing["phone_holder"]["phone"]["buttons"]
-        bodies = trimesh.load_mesh(source).split(only_watertight=False, repair=False)
         names = ["Rear shell", "Front shell"]
         names.extend(button["name"].replace("_", " ").title() for button in buttons)
-        groups = sorted(bodies, key=lambda mesh: mesh.bounds.mean(axis=0)[0])
-        ordered = sorted(groups[:2], key=lambda mesh: mesh.bounds.mean(axis=0)[1])
-        ordered.extend(sorted(groups[2:], key=lambda mesh: mesh.bounds.mean(axis=0)[1]))
+        ordered = ordered_solids(folder=folder, thing=thing)
         yield SummaryPlate(
             folder.name, record["display_name"], list(zip(names, ordered, strict=True)),
             [source.relative_to(ROOT).as_posix()],

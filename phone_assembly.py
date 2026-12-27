@@ -18,6 +18,8 @@ import yaml
 from phone_cad import export_scad
 from phone_catalogue import PROJECT_URL, ROOT, records, viewer_url, write_file
 from presentation import assembly_booklet, assembly_viewer
+import working_pieces
+from working_printed_pieces import book_part
 
 ASSETS = ROOT / "source_file/assembly"
 STUDIO = ROOT / "presentation"
@@ -30,17 +32,9 @@ def get_printed_pieces(**kwargs):
     holder = thing["phone_holder"]
     keys = ["rear", "front"]
     keys.extend(button["name"] for button in holder["phone"]["buttons"])
-    layout = trimesh.load_mesh(folder / "3dpr.stl")
-    pieces = list(layout.split(only_watertight=False))
-    if len(pieces) != len(keys) or not all(piece.is_volume for piece in pieces):
-        raise ValueError(f"{folder.name} must contain {len(keys)} closed printable pieces")
-    # In the print layout the shells are separated in Y and the inserts are
-    # placed in a column to their right, in the phone profile's button order.
-    pieces.sort(key=lambda piece: piece.bounds.mean(axis=0)[0])
-    shells = sorted(pieces[:2], key=lambda piece: piece.bounds.mean(axis=0)[1])
-    buttons = sorted(pieces[2:], key=lambda piece: piece.bounds.mean(axis=0)[1])
+    pieces = working_pieces.ordered_solids(folder=folder, thing=thing)
     transforms = thing["components"][0]["objects"]
-    for key, mesh, group in zip(keys, shells + buttons, transforms, strict=True):
+    for key, mesh, group in zip(keys, pieces, transforms, strict=True):
         matrix = trimesh.transformations.euler_matrix(*np.radians(group["rot"]))
         matrix[:3, 3] = group["pos"]
         mesh.apply_transform(np.linalg.inv(matrix))
@@ -165,6 +159,18 @@ def prepare_scene(**kwargs):
 def run_blender(**kwargs):
     job = kwargs["job"]
     scratch = kwargs["scratch"]
+    stamp = scratch / "render_hashes.json"
+    paths = [Path(job["output"]) / (view["name"]+".png") for view in job["views"]]
+    def digest(path):
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    sources = {item["source"]:digest(Path(item["source"])) for item in job["items"]}
+    fingerprint = hashlib.sha256(json.dumps([job, sources, digest(STUDIO/"render_phone.py")],
+                                            sort_keys=True).encode()).hexdigest()
+    previous = json.loads(stamp.read_bytes()) if stamp.exists() else {}
+    if previous.get("fingerprint") == fingerprint and all(
+            p.is_file() and previous["images"].get(p.name) == digest(p) for p in paths):
+        print(f"Verified {len(paths)} cached Blender views", flush=True)
+        return
     executable = kwargs.get("blender") or os.environ.get("BLENDER_EXE") or shutil.which("blender")
     if not executable:
         installed = sorted(Path("C:/Program Files/Blender Foundation").glob("Blender */blender.exe"))
@@ -180,6 +186,11 @@ def run_blender(**kwargs):
         result = subprocess.run(command, stdout=handle, stderr=subprocess.STDOUT)
     if result.returncode:
         raise RuntimeError(f"Blender failed. See {log}")
+    for path in paths:
+        with Image.open(path) as image:
+            if not image.getchannel("A").getbbox():
+                raise ValueError(f"Empty render at {path}")
+    write_file(stamp, json.dumps(dict(fingerprint=fingerprint, images={p.name:digest(p) for p in paths})))
 
 
 def presentation_sheet(**kwargs):
@@ -216,31 +227,37 @@ def build(**kwargs):
     raw.mkdir(parents=True, exist_ok=True)
     job, steps, printed, overlaps = prepare_scene(folder=folder, part=part, scratch=scratch, output=raw)
     run_blender(job=job, scratch=scratch, blender=kwargs.get("blender"))
+    rows = working_pieces.publish(folder=folder, part=part, raw=raw)
+    pieces = {row["role"]: row for row in rows}
     recipe = part["assembly_details"]
-    inventory = copy.deepcopy(recipe["inventory"])
+    order = printed + ["phone", "nut", "screw"]
+    inventory = {key:copy.deepcopy(recipe["inventory"][key]) for key in order}
     for key, item in inventory.items():
         item["key"] = key
+        item["step"], = [s["number"] for s in steps if key in s["loose_parts"]]
         if key in printed:
-            item["id"] = part["id"] + "__" + key
-            item["identity_source"] = "Printed in this holder layout"
+            if pieces[key]["step"] != item["step"]:
+                raise ValueError(f"Step for {key} does not match assembly")
+            item.update(book_part(pieces[key], PROJECT_URL))
+            item["plate"] = 1
         else:
             item["md5"] = hashlib.md5(item["id"].encode()).hexdigest()
             item["md5_6_alpha"] = hex_to_base36(item["md5"][:6])
             item["short_label"] = "oom.lt/a/" + item["md5_6_alpha"]
             item["short_url"] = "https://" + item["short_label"]
             item["identity_source"] = f"https://github.com/oomlout/{item['catalogue']}/tree/main/parts/{item['id']}"
-    # The handset catalogue is a sibling checkout with no configured remote.
-    handset = inventory["phone"]
-    handset["identity_source"] = f"Sibling checkout: {handset['catalogue']}/parts/{handset['id']}/working.yaml"
     book = {
         "cover_title": title,
         "cover_subtitle": f"{part['width']} × {part['height']} OOBB grid / {part['depth']} mm assembled",
-        "project_name": ROOT.name,
+        "project_name": PROJECT_URL.rsplit("/", 1)[1],
+        "viewer_url": viewer_url(folder),
+        "holder_url": f"{PROJECT_URL}/tree/main/parts/{folder.name}",
+        "parts_title": "Parts",
         "project_url": PROJECT_URL,
         "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
         "logo_symbol_subpaths": 3,
         "details_title": "Print and assembly",
-        "details": ["Print one copy of 3dpr.stl. Both shells and all three loose button inserts are already oriented for printing.",
+        "details": ["Print one copy of the five-piece layout. The three inserts run up the right column in order from volume up to volume down to power.",
                     *[step["action"] for step in steps],
                     "The handset is a dimensional reference model. Physical fit has yet to be tested."],
         "summary_title": "Printed pieces",
@@ -251,6 +268,7 @@ def build(**kwargs):
         "viewer_layout": "a4-landscape-four-step",
     }
     data = {
+        "source_hashes": working_pieces.source_hashes(folder),
         "configuration_title": title,
         "style": recipe["style"],
         "book": book,
@@ -263,25 +281,29 @@ def build(**kwargs):
     }
     assembly_booklet.publish(output=output, data=data)
     assembly_booklet.review_outputs(output=output, data=data)
+    buffer = io.StringIO(newline="")
+    columns = ["key", "name", "quantity", "id", "md5", "md5_6_alpha", "short_url", "identity_source", "index", "plate", "step"]
+    writer = csv.DictWriter(buffer, fieldnames=columns, extrasaction="ignore", lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(inventory.values())
+    write_file(output / "parts.csv", buffer.getvalue().encode("utf-8-sig"))
     assembly_viewer.publish(output=output, data=data)
     assembly = folder / "assembly"
     for name in ("assembly_instructions.pdf", "assembly_instructions.html", "assembly_manifest.json",
-                 "contact_sheet.png", "validation.json"):
+                 "contact_sheet.png", "validation.json", "parts.csv"):
         write_file(assembly / name, (output / name).read_bytes())
     for step in steps:
         card = Path("cards") / f"{step['key']}.png"
         write_file(assembly / card, (output / card).read_bytes())
-    buffer = io.StringIO(newline="")
-    columns = ["key", "name", "quantity", "id", "md5", "md5_6_alpha", "short_url", "identity_source"]
-    writer = csv.DictWriter(buffer, fieldnames=columns, extrasaction="ignore")
-    writer.writeheader()
-    writer.writerows(inventory.values())
-    write_file(assembly / "parts.csv", buffer.getvalue())
     sheet = presentation_sheet(raw=raw, title=title)
     write_png(folder / "3dpr_presentation.png", sheet)
     sheet.thumbnail((480, 480), Image.Resampling.LANCZOS)
     write_png(folder / "studio_thumbnail.png", sheet)
-    sequence = "\n".join(f"{step['number']}. {step['action']}" for step in steps)
+    sequence = []
+    for step in steps:
+        links = " · ".join(f"[{inventory[key]['name']}]({inventory[key]['identity_source']})" for key in step["add"])
+        sequence.append(f"{step['number']}. {step['action']}\n\n   {links}")
+    sequence = "\n\n".join(sequence)
     text = f"""# Assemble the {title}
 
 [Open assembly viewer]({viewer_url(folder)}) · [Printable A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)

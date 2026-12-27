@@ -9,41 +9,18 @@ from phone_catalogue import ROOT, cli_options
 
 
 def get_options(**kwargs):
-    return [
-        {
-            "phone_model": "phone_ios_iphone_11",
-            "display_name": "iPhone 11",
-            "design_note": "The rear camera opening clears the modelled camera envelope. One adjacent M3 grid position at X 75, Y −37.5 mm is omitted on both halves to retain material around the opening. The four shell fasteners keep their original positions.",
-            "phone_id": "phone_ios_iphone_11_64_gb_white_color_apple_a2221",
-            "width": "11",
-            "height": "7",
-            "depth": "12",
-        },
-        {
-            "phone_model": "phone_ios_iphone_6",
-            "display_name": "iPhone 6",
-            "phone_id": "phone_ios_iphone_6_64_gb_gold_color_apple_a1586",
-            "width": "10",
-            "height": "6",
-            "depth": "12",
-        },
-        {
-            "phone_model": "phone_ios_iphone_6_s",
-            "display_name": "iPhone 6s",
-            "phone_id": "phone_ios_iphone_6_s_64_gb_gold_color_apple_a1688",
-            "width": "10",
-            "height": "6",
-            "depth": "12",
-        },
-        {
-            "phone_model": "phone_ios_iphone_6_s_plus",
-            "display_name": "iPhone 6s Plus",
-            "phone_id": "phone_ios_iphone_6_s_plus_64_gb_space_gray_color_apple_a1687",
-            "width": "12",
-            "height": "7",
-            "depth": "12",
-        },
-    ]
+    from working_populate import definition, DIRECTORY
+    directory = kwargs.get("definition_dir", DIRECTORY)
+    active = []
+    active.append("oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth")
+    active.append("oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth")
+    active.append("oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth")
+    active.append("oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth")
+    options = []
+    for identity in active:
+        record = definition(identity=identity, definition_dir=directory)
+        options.append(dict(record["model"], printed_pieces=record["printed_pieces"]))
+    return options
 
 
 def define_assembly(**kwargs):
@@ -89,51 +66,50 @@ def define_assembly(**kwargs):
             "catalogue": "oomp_hardware_screw_version_5",
         },
     }
-    steps = [
-        {
-            "title": "Seat the nuts",
-            "action": "Press four M3 nuts into the hexagonal pockets on the underside of the rear shell. Support the nuts as you turn the shell pocket-side up.",
-            "add": ["rear", "nut"],
-            "lift_mm": {
-                "nut": -14,
-            },
-            "eye": [0.35, -0.85, -0.85],
+    steps = []
+    steps.append({
+        "title": "Seat the nuts",
+        "action": "Press four M3 nuts into the hexagonal pockets on the underside of the rear shell. Support the nuts as you turn the shell pocket-side up.",
+        "add": ["rear", "nut"],
+        "lift_mm": {
+            "nut": -14,
         },
-        {
-            "title": "Place the inserts",
-            "action": "Lay the two volume inserts and the opposing power insert into their side channels. Match each retaining flange to its recess and check that the stems slide.",
-            "add": ["volume_up", "volume_down", "power"],
-            "lift_mm": {
-                "volume_up": 12,
-                "volume_down": 12,
-                "power": 12,
-            },
+        "eye": [0.35, -0.85, -0.85],
+    })
+    steps.append({
+        "title": "Place the inserts",
+        "action": "Lay the two volume inserts and the opposing power insert into their side channels. Match each retaining flange to its recess and check that the stems slide.",
+        "add": ["volume_up", "volume_down", "power"],
+        "lift_mm": {
+            "volume_up": 12,
+            "volume_down": 12,
+            "power": 12,
         },
-        {
-            "title": "Fit the phone",
-            "action": f"Lower the bare {phone_name} screen-up into the rear shell. Align the camera with the rear opening and the Lightning port with the end cutout.",
-            "add": ["phone"],
-            "lift_mm": {
-                "phone": 25,
-            },
+    })
+    steps.append({
+        "title": "Fit the phone",
+        "action": f"Lower the bare {phone_name} screen-up into the rear shell. Align the camera with the rear opening and the Lightning port with the end cutout.",
+        "add": ["phone"],
+        "lift_mm": {
+            "phone": 25,
         },
-        {
-            "title": "Close the holder",
-            "action": "Lower the front bezel over the screen. Align the four countersinks with the rear nuts and keep the button flanges in their channels.",
-            "add": ["front"],
-            "lift_mm": {
-                "front": 28,
-            },
+    })
+    steps.append({
+        "title": "Close the holder",
+        "action": "Lower the front bezel over the screen. Align the four countersinks with the rear nuts and keep the button flanges in their channels.",
+        "add": ["front"],
+        "lift_mm": {
+            "front": 28,
         },
-        {
-            "title": "Join the shells",
-            "action": "Start all four M3 × 12 mm countersunk screws from the front. Tighten evenly until the halves meet, then check that each button moves freely and the charging plug clears the end wall.",
-            "add": ["screw"],
-            "lift_mm": {
-                "screw": 19,
-            },
+    })
+    steps.append({
+        "title": "Join the shells",
+        "action": "Start all four M3 × 12 mm countersunk screws from the front. Tighten evenly until the halves meet, then check that each button moves freely and the charging plug clears the end wall.",
+        "add": ["screw"],
+        "lift_mm": {
+            "screw": 19,
         },
-    ]
+    })
     style = {
         "page_mm": [297, 210],
         "columns": 2,
@@ -160,7 +136,7 @@ def define_assembly(**kwargs):
 
 def main(**kwargs):
     selected = kwargs.get("filter", "")
-    options = kwargs.get("options", get_options(**kwargs))
+    options = kwargs["options"] if "options" in kwargs else get_options(**kwargs)
     extras = []
     for option in options:
         part = copy.deepcopy(option)
@@ -187,6 +163,13 @@ def main(**kwargs):
         }
         part["oobb_details"].update(copy.deepcopy(option.get("oobb_details", {})))
         part["assembly_details"] = define_assembly(**part)
+        recipe = part["assembly_details"]
+        for spec in part["printed_pieces"]:
+            role = spec["role"]
+            step, = [i for i, action in enumerate(recipe["steps"], 1) if role in action["add"]]
+            if step != spec["step"] or recipe["inventory"][role]["quantity"] != 1:
+                raise ValueError(f"Check first use of {role} in {part['phone_model']}")
+            recipe["inventory"][role]["name"] = spec["name"]
         extras.append(part)
     if not extras:
         raise ValueError(f"No phone holder matches {selected!r}")

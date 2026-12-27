@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+index: 4
+role: volume_down
+name: Volume down insert
+folder: part_4
+step: 2
+links:
+  a: https://oom.lt/a/3v4pmb_4
+  bip: https://oom.lt/bip/glide_gospel_orphan_orbit_4
+  md5: https://oom.lt/md5/630c9a_4
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_4
+plate: 1
+layout_offset_mm:
+- 97.0
+- 22.0
+- -0.0
+stl_sha256: 850557f0e034587da69b0f493f441fea9093549350b19cf25a60b63604f0214f
+scad_sha256: 3e14ae1fb855299b7b47aa04eff057338429a866a911c7ef5e5d650adf58fba1
+preview_sha256: b5608e4282e3d8f0f7eea4a1531c9603bd23dfc320430ebe25b983e86f4ced23
+usage: Use one for the iPhone 11 holder. The complete plate already includes it.

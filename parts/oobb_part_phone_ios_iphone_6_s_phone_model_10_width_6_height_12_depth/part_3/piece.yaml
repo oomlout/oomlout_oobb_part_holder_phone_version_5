@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth
+index: 3
+role: volume_up
+name: Volume up insert
+folder: part_3
+step: 2
+links:
+  a: https://oom.lt/a/7c6rsk_3
+  bip: https://oom.lt/bip/rose_pelican_always_chunk_3
+  md5: https://oom.lt/md5/bc1448_3
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth_3
+plate: 1
+layout_offset_mm:
+- 89.5
+- 0.0
+- -0.0
+stl_sha256: f7a329446e8d2fb9e835e04e8d5828d7cf9947723bac70b9d16ee14b20a93246
+scad_sha256: 7475eb24cee20a23edeaf260e13da4bffc5399daf9c317645cd42b5d5db91d2b
+preview_sha256: aea86d13c5dbf72b2d9fc5af777de76e03c9e3f8421732c2b91d7159c1e8d223
+usage: Use one for the iPhone 6s holder. The complete plate already includes it.

@@ -10,7 +10,7 @@ Install the print-writer dependencies with `python -m pip install -r components/
 
 ## Editable inputs
 
-- Edit the four grid sizes and model identities in [get_options](../working_oomp_populate.py). Preserve an existing ID when changing assembly instructions or fit parameters. Taxonomy dimensions form part of the ID.
+- The [active model list](../working_oomp_populate.py) loads [four full-ID records](../config/part_details/). Edit model details and numbered pieces there. Preserve an existing ID when changing assembly instructions or fit parameters. Taxonomy dimensions form part of the ID.
 - Edit the labelled dimensions in [PHONE_MODELS](../working_scad_holder_basic.py). Length, width, thickness and control locations are in millimetres. Positive X points toward the top of the phone, positive Z toward the screen. Each profile includes the original source notes and the approximations used for its rounded edges.
 - The holder recipe fixes the shell's outside corner radius at the original 5 mm and uses the same radius when checking mounting-hole clearance.
 - Edit hardware quantities, step wording, illustration offsets and page style in `define_assembly` in the populate file. After changing the stock screw size or shell depth, update the hardware record and illustration mesh to match. The original designs use M3 × 12 mm screws.
@@ -19,7 +19,7 @@ Install the print-writer dependencies with `python -m pip install -r components/
 ## Rebuild by stage
 
 ```powershell
-python working_oomp_populate.py
+python working_populate.py
 python working_oomp.py
 python working_scad.py
 python working_action.py
@@ -32,6 +32,8 @@ The final stage makes one editable plate per phone model from the five printed s
 The assembly build reverses the print transforms, places the dimensional handset and hardware, and renders the steps in Blender. Each part carries the PDF, self-contained HTML, parts list, illustrated steps and validation results. The GitHub Pages viewer opens on the cover. Printed pieces and hardware share page 3, the instructions use four panels per page, and Build notes precedes the back cover. Print the PDF as A4 landscape or apply booklet imposition for a folded copy. Render intermediates live in the ignored `build/` directory.
 
 Navigation keeps the original taxonomy paths and a byte-identical production STL beside each leaf's OOMP ID. Run `python -m unittest discover -s tests` to check the build entry points and geometry contracts.
+
+The [numbered piece publisher](../working_pieces.py) extracts each solid from the print layout and generates its standalone OpenSCAD from the matching component group. See the [release checks](../README_AI.md) for independent compilation and browser tests.
 
 ## Illustration sources
 

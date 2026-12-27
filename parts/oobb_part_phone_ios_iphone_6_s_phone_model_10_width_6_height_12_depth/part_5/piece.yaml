@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth
+index: 5
+role: power
+name: Power insert
+folder: part_5
+step: 2
+links:
+  a: https://oom.lt/a/7c6rsk_5
+  bip: https://oom.lt/bip/rose_pelican_always_chunk_5
+  md5: https://oom.lt/md5/bc1448_5
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth_5
+plate: 1
+layout_offset_mm:
+- 89.5
+- 44.0
+- -0.0
+stl_sha256: 1313d1713250b79ff1538c6f3fdd71bcf5fefa18747146a64c78060c33c07bbe
+scad_sha256: 5d5552174cfe35a09e9a1e8c06668580bb292967e5e2cf8e10572588f608828d
+preview_sha256: 85709a0f73cb466db847d885893d2b588155ac8667c5a56c35efb213143268ae
+usage: Use one for the iPhone 6s holder. The complete plate already includes it.

@@ -122,33 +122,33 @@ template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9
 slice_validation:
 - file: working.3mf
   sha256: 341624cba54d587abb2a7c8cc67f51fe1e209d0e8579a62c79a60f4c5f4f4c9f
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6938388
+    gcode_bytes: 6938332
     warnings: ''
   - plate: 2
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6502083
+    gcode_bytes: 6501548
     warnings: ''
   - plate: 3
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6805073
+    gcode_bytes: 6804958
     warnings: ''
   - plate: 4
     objects: 5
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 8230132
+    gcode_bytes: 8229870
     warnings: ''

@@ -115,6 +115,27 @@ oobb_type: holder_basic
 phone_id: phone_ios_iphone_11_64_gb_white_color_apple_a2221
 phone_model: phone_ios_iphone_11
 prepare_print: true
+printed_pieces:
+- index: 1
+  name: Rear shell
+  role: rear
+  step: 1
+- index: 2
+  name: Front bezel
+  role: front
+  step: 4
+- index: 3
+  name: Volume up insert
+  role: volume_up
+  step: 2
+- index: 4
+  name: Volume down insert
+  role: volume_down
+  step: 2
+- index: 5
+  name: Power insert
+  role: power
+  step: 2
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''

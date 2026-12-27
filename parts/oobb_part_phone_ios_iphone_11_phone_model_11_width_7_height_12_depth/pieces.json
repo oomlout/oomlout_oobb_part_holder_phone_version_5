@@ -1,0 +1,122 @@
+[
+  {
+    "parent": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+    "index": 1,
+    "role": "rear",
+    "name": "Rear shell",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/3v4pmb_1",
+      "bip": "https://oom.lt/bip/glide_gospel_orphan_orbit_1",
+      "md5": "https://oom.lt/md5/630c9a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_1"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      -58.0,
+      -0.0
+    ],
+    "stl_sha256": "90a26a01e1797224bdea1450cc62951b058e762d20ad63dc4d8632d11011174f",
+    "scad_sha256": "52ef8ee1109ee0df0b29730b7c0920597f3ae51990d4c41269dea81c9714f2cd",
+    "preview_sha256": "27e3b64f8a7d69fc4400ce7b78d90203ac4a9d7e65acce996e789940e6799a6b",
+    "usage": "Use one for the iPhone 11 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+    "index": 2,
+    "role": "front",
+    "name": "Front bezel",
+    "folder": "part_2",
+    "step": 4,
+    "links": {
+      "a": "https://oom.lt/a/3v4pmb_2",
+      "bip": "https://oom.lt/bip/glide_gospel_orphan_orbit_2",
+      "md5": "https://oom.lt/md5/630c9a_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_2"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      0.0,
+      58.0,
+      -0.0
+    ],
+    "stl_sha256": "13bb4c5378c808a2a9b618bb826208926e568af1ff2f96727046ecc7c7abd5e8",
+    "scad_sha256": "6744777450939f957772e391b89006cdc8f0213c885c55ea1a765ecd60027ba3",
+    "preview_sha256": "2be05e27e041d11be4a53696a353c3f418559292bbaaf1a76e1440ce13c91e03",
+    "usage": "Use one for the iPhone 11 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+    "index": 3,
+    "role": "volume_up",
+    "name": "Volume up insert",
+    "folder": "part_3",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/3v4pmb_3",
+      "bip": "https://oom.lt/bip/glide_gospel_orphan_orbit_3",
+      "md5": "https://oom.lt/md5/630c9a_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_3"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      97.0,
+      0.0,
+      -0.0
+    ],
+    "stl_sha256": "16922d9ec32ec968c5e20d539ea06651c368b60855f3d113a72141615d9463dc",
+    "scad_sha256": "f31efe55b71b946328ae84a874894132dd65ede5b642bc8b768de93324356aa2",
+    "preview_sha256": "3bfa13c7226ed11b72f1707581fe2443a94f6917b60f1f7c437f6f901432f3d0",
+    "usage": "Use one for the iPhone 11 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+    "index": 4,
+    "role": "volume_down",
+    "name": "Volume down insert",
+    "folder": "part_4",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/3v4pmb_4",
+      "bip": "https://oom.lt/bip/glide_gospel_orphan_orbit_4",
+      "md5": "https://oom.lt/md5/630c9a_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_4"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      97.0,
+      22.0,
+      -0.0
+    ],
+    "stl_sha256": "850557f0e034587da69b0f493f441fea9093549350b19cf25a60b63604f0214f",
+    "scad_sha256": "3e14ae1fb855299b7b47aa04eff057338429a866a911c7ef5e5d650adf58fba1",
+    "preview_sha256": "b5608e4282e3d8f0f7eea4a1531c9603bd23dfc320430ebe25b983e86f4ced23",
+    "usage": "Use one for the iPhone 11 holder. The complete plate already includes it."
+  },
+  {
+    "parent": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+    "index": 5,
+    "role": "power",
+    "name": "Power insert",
+    "folder": "part_5",
+    "step": 2,
+    "links": {
+      "a": "https://oom.lt/a/3v4pmb_5",
+      "bip": "https://oom.lt/bip/glide_gospel_orphan_orbit_5",
+      "md5": "https://oom.lt/md5/630c9a_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_5"
+    },
+    "plate": 1,
+    "layout_offset_mm": [
+      97.0,
+      44.0,
+      -0.0
+    ],
+    "stl_sha256": "d230bd8feda41a6126a29b894813167830f37bd168a93efca2c539584e2e9a8e",
+    "scad_sha256": "094472398cf19a39e6fa0313561f253ea83c3b370196530ed8ed74b7a260bf7d",
+    "preview_sha256": "16e55d1199a317ed332afcc4a403b61f420d02e17a2fc06ac019593620acb4e9",
+    "usage": "Use one for the iPhone 11 holder. The complete plate already includes it."
+  }
+]

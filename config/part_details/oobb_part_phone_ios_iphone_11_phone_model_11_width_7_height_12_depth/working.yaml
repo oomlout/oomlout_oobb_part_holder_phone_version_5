@@ -1,0 +1,32 @@
+id: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+model:
+  phone_model: phone_ios_iphone_11
+  display_name: iPhone 11
+  design_note: The rear camera opening clears the modelled camera envelope. One adjacent
+    M3 grid position at X 75, Y −37.5 mm is omitted on both halves to retain material
+    around the opening. The four shell fasteners keep their original positions.
+  phone_id: phone_ios_iphone_11_64_gb_white_color_apple_a2221
+  width: '11'
+  height: '7'
+  depth: '12'
+printed_pieces:
+- index: 1
+  role: rear
+  name: Rear shell
+  step: 1
+- index: 2
+  role: front
+  name: Front bezel
+  step: 4
+- index: 3
+  role: volume_up
+  name: Volume up insert
+  step: 2
+- index: 4
+  role: volume_down
+  name: Volume down insert
+  step: 2
+- index: 5
+  role: power
+  name: Power insert
+  step: 2

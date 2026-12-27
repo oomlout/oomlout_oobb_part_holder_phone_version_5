@@ -115,6 +115,27 @@ oobb_type: holder_basic
 phone_id: phone_ios_iphone_11_64_gb_white_color_apple_a2221
 phone_model: phone_ios_iphone_11
 prepare_print: true
+printed_pieces:
+- index: 1
+  name: Rear shell
+  role: rear
+  step: 1
+- index: 2
+  name: Front bezel
+  role: front
+  step: 4
+- index: 3
+  name: Volume up insert
+  role: volume_up
+  step: 2
+- index: 4
+  name: Volume down insert
+  role: volume_down
+  step: 2
+- index: 5
+  name: Power insert
+  role: power
+  step: 2
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -233,12 +254,15 @@ name_no_class: Oobb Part Phone Ios Iphone 11 Phone Model 11 Width 7 Height 12 De
 name_no_type: Oobb Part Phone Ios Iphone 11 Phone Model 11 Width 7 Height 12 Depth
 name_no_size: Oobb Part Phone Ios Iphone 11 Phone Model 11 Width 7 Height 12 Depth
 md5: 630c9a734df1754751d627b419118d15
+md5_6_alpha: 3v4pmb
+md5_6_alpha_upper: 3V4PMB
+md5_6_alpha_legacy: 3v4pm
+bip_39_4_word_space: glide gospel orphan orbit
+bip_39_4_word_underscore: glide_gospel_orphan_orbit
 md5_5: 630c9
 md5_5_upper: 630C9
 md5_6: 630c9a
 md5_6_upper: 630C9A
-md5_6_alpha: 3v4pm
-md5_6_alpha_upper: 3V4PM
 md5_10: 630c9a734d
 md5_10_upper: 630C9A734D
 bip_39_full_array:
@@ -271,3 +295,9 @@ bip_39_3_word_array:
 bip_39_3_word_space: glide gospel orphan
 bip_39_3_word_no_space: glidegospelorphan
 bip_39_3_word_underscore: glide_gospel_orphan
+bip_39_4_word_array:
+- glide
+- gospel
+- orphan
+- orbit
+bip_39_4_word_no_space: glidegospelorphanorbit

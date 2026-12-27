@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth
+index: 2
+role: front
+name: Front bezel
+folder: part_2
+step: 4
+links:
+  a: https://oom.lt/a/7c6rsk_2
+  bip: https://oom.lt/bip/rose_pelican_always_chunk_2
+  md5: https://oom.lt/md5/bc1448_2
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_phone_model_10_width_6_height_12_depth_2
+plate: 1
+layout_offset_mm:
+- 0.0
+- 50.5
+- -0.0
+stl_sha256: 623d21fffc6c9edf51a7d905161d53e31466b1d35466dff3faeb19dd2e9a1e87
+scad_sha256: 4d6155b5ef837dedf13ee75b6662a05e71cf8a44441bde7141fccdb57598fae1
+preview_sha256: 405b99aad427565d8d837e7fe5c9564479ada448d37e8448f67ab01b78ca8715
+usage: Use one for the iPhone 6s holder. The complete plate already includes it.

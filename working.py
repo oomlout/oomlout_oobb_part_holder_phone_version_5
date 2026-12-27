@@ -30,8 +30,8 @@ def run(**kwargs):
         native_options["recipe_source"] = "working_scad"
 
     if run_populate:
-        import working_oomp_populate
-        working_oomp_populate.main(**kwargs)
+        import working_populate
+        working_populate.main(**kwargs)
 
     if run_oomp:
         import working_oomp

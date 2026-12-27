@@ -1,0 +1,21 @@
+parent: oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth
+index: 5
+role: power
+name: Power insert
+folder: part_5
+step: 2
+links:
+  a: https://oom.lt/a/4bsxsv_5
+  bip: https://oom.lt/bip/humble_foam_because_shock_5
+  md5: https://oom.lt/md5/6eeb40_5
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_5
+plate: 1
+layout_offset_mm:
+- 104.5
+- 44.0
+- -0.0
+stl_sha256: 191f0b4a7c3882fa4deaba6867403a80c23328c362369099d28846e1e40313fb
+scad_sha256: 08208676e8188b012b715377234f249cee89b1ea4c83d5e0dc1b5cc33e2b1f81
+preview_sha256: 2d53c0a561e18a2c907330183b696233fef483d22fc56ca8b90e3974f63cefde
+usage: Use one for the iPhone 6s Plus holder. The complete plate already includes
+  it.

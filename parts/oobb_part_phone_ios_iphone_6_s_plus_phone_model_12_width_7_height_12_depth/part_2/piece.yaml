@@ -1,0 +1,21 @@
+parent: oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth
+index: 2
+role: front
+name: Front bezel
+folder: part_2
+step: 4
+links:
+  a: https://oom.lt/a/4bsxsv_2
+  bip: https://oom.lt/bip/humble_foam_because_shock_2
+  md5: https://oom.lt/md5/6eeb40_2
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_s_plus_phone_model_12_width_7_height_12_depth_2
+plate: 1
+layout_offset_mm:
+- 0.0
+- 58.0
+- -0.0
+stl_sha256: d6e8c103af10078e1fbdab56a6f7afb41e5ee01d25c1c3378538a0e09aeed1b2
+scad_sha256: b675076df2bb8882fb2741b7e6047397b55c1c09515ba983692dff5a929d86df
+preview_sha256: 11b3e0c4b634f32733676dc7fda18b324507ab5fe4b58ce9d4920d290e2385c3
+usage: Use one for the iPhone 6s Plus holder. The complete plate already includes
+  it.

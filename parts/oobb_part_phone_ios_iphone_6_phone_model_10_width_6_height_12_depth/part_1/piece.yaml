@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth
+index: 1
+role: rear
+name: Rear shell
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/6q1dqk_1
+  bip: https://oom.lt/bip/proof_know_opera_endless_1
+  md5: https://oom.lt/md5/ac4f7e_1
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_1
+plate: 1
+layout_offset_mm:
+- 0.0
+- -50.5
+- -0.0
+stl_sha256: 66838b07d53a81a33b2266ef534b11a341b33cb0346fc95ab5c36e226ba6d279
+scad_sha256: 939480548d8ea55d8c9dded02972ad844b9a6207dcc4bf7ad863fc26ca816b68
+preview_sha256: 772020b354ac6c052077e24c8283e0dc2c38c523dd63a890c086c0184d6c114f
+usage: Use one for the iPhone 6 holder. The complete plate already includes it.

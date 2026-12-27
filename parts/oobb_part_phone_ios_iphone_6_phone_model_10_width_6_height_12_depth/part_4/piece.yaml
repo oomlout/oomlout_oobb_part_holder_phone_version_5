@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth
+index: 4
+role: volume_down
+name: Volume down insert
+folder: part_4
+step: 2
+links:
+  a: https://oom.lt/a/6q1dqk_4
+  bip: https://oom.lt/bip/proof_know_opera_endless_4
+  md5: https://oom.lt/md5/ac4f7e_4
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_6_phone_model_10_width_6_height_12_depth_4
+plate: 1
+layout_offset_mm:
+- 89.5
+- 22.0
+- -0.0
+stl_sha256: a2c34d87e834999edd6e6c90aed53361bbdcf1edba41c8f853d1622868d15a46
+scad_sha256: 5da120cd39f68008f125a37ac3f1a673e81bd39a48980a054beb8b85bf9a61a1
+preview_sha256: a30d7daad454275f1b65db78982916c6a140cd6b593d2fca8268fe9ce3b6e3ef
+usage: Use one for the iPhone 6 holder. The complete plate already includes it.

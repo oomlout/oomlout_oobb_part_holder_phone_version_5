@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+index: 5
+role: power
+name: Power insert
+folder: part_5
+step: 2
+links:
+  a: https://oom.lt/a/3v4pmb_5
+  bip: https://oom.lt/bip/glide_gospel_orphan_orbit_5
+  md5: https://oom.lt/md5/630c9a_5
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_5
+plate: 1
+layout_offset_mm:
+- 97.0
+- 44.0
+- -0.0
+stl_sha256: d230bd8feda41a6126a29b894813167830f37bd168a93efca2c539584e2e9a8e
+scad_sha256: 094472398cf19a39e6fa0313561f253ea83c3b370196530ed8ed74b7a260bf7d
+preview_sha256: 16e55d1199a317ed332afcc4a403b61f420d02e17a2fc06ac019593620acb4e9
+usage: Use one for the iPhone 11 holder. The complete plate already includes it.

@@ -112,6 +112,27 @@ oobb_type: holder_basic
 phone_id: phone_ios_iphone_6_s_64_gb_gold_color_apple_a1688
 phone_model: phone_ios_iphone_6_s
 prepare_print: true
+printed_pieces:
+- index: 1
+  name: Rear shell
+  role: rear
+  step: 1
+- index: 2
+  name: Front bezel
+  role: front
+  step: 4
+- index: 3
+  name: Volume up insert
+  role: volume_up
+  step: 2
+- index: 4
+  name: Volume down insert
+  role: volume_down
+  step: 2
+- index: 5
+  name: Power insert
+  role: power
+  step: 2
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -230,12 +251,15 @@ name_no_class: Oobb Part Phone Ios Iphone 6 S Phone Model 10 Width 6 Height 12 D
 name_no_type: Oobb Part Phone Ios Iphone 6 S Phone Model 10 Width 6 Height 12 Depth
 name_no_size: Oobb Part Phone Ios Iphone 6 S Phone Model 10 Width 6 Height 12 Depth
 md5: bc14481e145c317035203d0aa03d0e52
+md5_6_alpha: 7c6rsk
+md5_6_alpha_upper: 7C6RSK
+md5_6_alpha_legacy: 7c6rs
+bip_39_4_word_space: rose pelican always chunk
+bip_39_4_word_underscore: rose_pelican_always_chunk
 md5_5: bc144
 md5_5_upper: BC144
 md5_6: bc1448
 md5_6_upper: BC1448
-md5_6_alpha: 7c6rs
-md5_6_alpha_upper: 7C6RS
 md5_10: bc14481e14
 md5_10_upper: BC14481E14
 bip_39_full_array:
@@ -268,3 +292,9 @@ bip_39_3_word_array:
 bip_39_3_word_space: rose pelican always
 bip_39_3_word_no_space: rosepelicanalways
 bip_39_3_word_underscore: rose_pelican_always
+bip_39_4_word_array:
+- rose
+- pelican
+- always
+- chunk
+bip_39_4_word_no_space: rosepelicanalwayschunk

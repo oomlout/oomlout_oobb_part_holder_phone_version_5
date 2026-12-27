@@ -1,0 +1,20 @@
+parent: oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth
+index: 1
+role: rear
+name: Rear shell
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/3v4pmb_1
+  bip: https://oom.lt/bip/glide_gospel_orphan_orbit_1
+  md5: https://oom.lt/md5/630c9a_1
+  oomp: https://oom.lt/oomp/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth_1
+plate: 1
+layout_offset_mm:
+- 0.0
+- -58.0
+- -0.0
+stl_sha256: 90a26a01e1797224bdea1450cc62951b058e762d20ad63dc4d8632d11011174f
+scad_sha256: 52ef8ee1109ee0df0b29730b7c0920597f3ae51990d4c41269dea81c9714f2cd
+preview_sha256: 27e3b64f8a7d69fc4400ce7b78d90203ac4a9d7e65acce996e789940e6799a6b
+usage: Use one for the iPhone 11 holder. The complete plate already includes it.
