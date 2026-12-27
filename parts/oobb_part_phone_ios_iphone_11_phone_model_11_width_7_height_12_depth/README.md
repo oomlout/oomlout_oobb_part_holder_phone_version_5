@@ -2,7 +2,7 @@
 # iPhone 11 holder
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_phone_version_5/parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 **Before you print** — Measure the phone without its case. This example uses an 11 × 7 grid and a 12 mm assembled frame.
 

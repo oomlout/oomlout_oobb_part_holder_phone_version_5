@@ -4,7 +4,7 @@
 <!-- workshop:start -->
 Fit a bare phone between front and rear shells. Select the exact phone model so the button inserts and rear camera opening line up.
 
-[Example design](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/) · [Print project](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/working.3mf) · [Print layout](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.stl) · [Offline guide](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/) · [Print project](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/working.3mf) · [Print layout](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_phone_version_5/parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a phone in a landscape frame](showcase/in-use.jpg)](showcase/workshop.blend)
 
