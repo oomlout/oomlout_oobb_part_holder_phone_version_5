@@ -1,0 +1,57 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth",
+  "example": "a phone in a landscape frame",
+  "purpose": "Fit a bare phone between front and rear shells. Select the exact phone model so the button inserts and rear camera opening line up.",
+  "caption": "The iPhone 11 frame surrounds an illustrative audio display. The volume and power inserts remain accessible along the long edges.",
+  "check": "Measure the phone without its case. This example uses an 11 × 7 grid and a 12 mm assembled frame.",
+  "verify": "Check camera relief, screen edge, cable access and free movement of each button. Retain the order of the two volume inserts.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "After editing the definition, run this in the project Python environment. A selected build can also refresh shared outputs.\n\n~~~python\nfrom action_make_all import main\nmain(filter='{id}')\n~~~",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

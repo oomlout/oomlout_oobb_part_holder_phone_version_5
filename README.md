@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB phone holders
 
+<!-- workshop:start -->
+Fit a bare phone between front and rear shells. Select the exact phone model so the button inserts and rear camera opening line up.
+
+[Example design](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/) · [Print project](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/working.3mf) · [Print layout](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.stl) · [Offline guide](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a phone in a landscape frame](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The iPhone 11 frame surrounds an illustrative audio display. The volume and power inserts remain accessible along the long edges.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the phone without its case. This example uses an 11 × 7 grid and a 12 mm assembled frame.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Printable holders for bare iPhones on the 15 mm OOBB grid. The shells leave the display, camera and charging port accessible and carry separate inserts for the volume and power controls. These are the original OneDrive holder designs, regenerated with Oomlout's OOBB v5 library. [OOBB v5](https://github.com/oomlout/oomlout_oobb_version_5)
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
