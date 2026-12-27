@@ -51,7 +51,7 @@ from action_make_all import main
 main(filter='oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth')
 ~~~
 
-**Check the result** — Check camera relief, screen edge, cable access and free movement of each button. Retain the order of the two volume inserts.
+**Check the result** — Check camera relief, screen edge, cable access and free movement of each button. Retain the order of the two volume inserts. Measure the phone without its case. This example uses an 11 × 7 grid and a 12 mm assembled frame.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 5 indexed pieces](part_1/)
 <!-- workshop:end -->

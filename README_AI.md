@@ -50,13 +50,17 @@ from action_make_all import main
 main(filter='oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth')
 ~~~
 
-**Check the result** — Check camera relief, screen edge, cable access and free movement of each button. Retain the order of the two volume inserts.
+**Check the result** — Check camera relief, screen edge, cable access and free movement of each button. Retain the order of the two volume inserts. Measure the phone without its case. This example uses an 11 × 7 grid and a 12 mm assembled frame.
 
 [Layout SCAD](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.scad) · [Layout STL](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/3dpr.stl) · [Printer project](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/working.3mf) · [Plate assignments](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/plates.yaml) · [Assembly PDF](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/assembly/assembly_instructions.pdf) · [First of 5 indexed pieces](parts/oobb_part_phone_ios_iphone_11_phone_model_11_width_7_height_12_depth/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Run from the repository root with the [build dependencies](presentation/README.md). The source catalogue uses one [record per full ID](config/part_details/). Keep the four active IDs and assembly actions in [working_oomp_populate.py](working_oomp_populate.py) and edit the handset measurements in [working_scad_holder_basic.py](working_scad_holder_basic.py).
